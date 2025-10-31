@@ -1,0 +1,76 @@
+
+eff_Diamond.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+01
+  rotate: false
+  xy: 830, 36
+  size: 91, 71
+  orig: 91, 71
+  offset: 0, 0
+  index: -1
+010
+  rotate: false
+  xy: 2, 2
+  size: 105, 105
+  orig: 105, 105
+  offset: 0, 0
+  index: -1
+02
+  rotate: false
+  xy: 923, 41
+  size: 88, 66
+  orig: 88, 66
+  offset: 0, 0
+  index: -1
+03
+  rotate: false
+  xy: 632, 43
+  size: 100, 64
+  orig: 100, 64
+  offset: 0, 0
+  index: -1
+04
+  rotate: false
+  xy: 425, 44
+  size: 102, 63
+  orig: 102, 63
+  offset: 0, 0
+  index: -1
+05
+  rotate: false
+  xy: 320, 44
+  size: 103, 63
+  orig: 103, 63
+  offset: 0, 0
+  index: -1
+06
+  rotate: false
+  xy: 109, 25
+  size: 104, 82
+  orig: 104, 82
+  offset: 0, 0
+  index: -1
+07
+  rotate: false
+  xy: 215, 30
+  size: 103, 77
+  orig: 103, 77
+  offset: 0, 0
+  index: -1
+08
+  rotate: false
+  xy: 529, 43
+  size: 101, 64
+  orig: 101, 64
+  offset: 0, 0
+  index: -1
+09
+  rotate: false
+  xy: 734, 42
+  size: 94, 65
+  orig: 94, 65
+  offset: 0, 0
+  index: -1
